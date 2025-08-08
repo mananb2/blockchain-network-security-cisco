@@ -1,0 +1,33 @@
+{
+  "devices": {
+    "09cb993a9fa5d6be30ef20f5df3ac216ad49e988c60adbc4df8827fb15790188": {
+      "mac": "00:50:0F:A0:B5:19",
+      "owner": "Student",
+      "ts": 1754644688
+    }
+  },
+  "tokens": {
+    "6a79353d81ba7588a2e78bc9921f429f817a69735ddb08f5ce940f963733c9a7": {
+      "mac": "00:50:0F:A0:B5:19",
+      "token": "000435cb6dae6857",
+      "exp": 1754645000
+    }
+  },
+  "logs": [
+    {
+      "event": "enroll",
+      "mac": "00:50:0F:A0:B5:19",
+      "ts": 1754644664
+    },
+    {
+      "event": "enroll",
+      "mac": "00:50:0F:A0:B5:19",
+      "ts": 1754644688
+    },
+    {
+      "event": "issue_token",
+      "mac": "00:50:0F:A0:B5:19",
+      "ts": 1754644700
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blockchain Access Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Network Access Portal</h1>
+    <p>You are in <strong>Quarantine VLAN (10)</strong>. To gain secure access, paste the <em>Token</em> you received from the Blockchain Verifier and your device MAC address.</p>
+    <form>
+      <label>MAC Address</label>
+      <input placeholder="AA:BB:CC:DD:EE:FF">
+      <label>Token</label>
+      <input placeholder="paste token here">
+      <button type="button" onclick="alert('For demo only: token captured. Admin moves your port to VLAN 20 after verification!')">Submit</button>
+    </form>
+    <p class="hint">Admin runs <code>/verify</code> on the verifier. Upon approval, the switch port is moved to VLAN 20.</p>
+  </div>
+</body>
+</html>
