@@ -184,4 +184,4 @@ curl -X POST http://127.0.0.1:5000/verify -H "Content-Type: application/json"  -
 - **MFA**: Tokens can be ephemeral (time-bound, one-time use).
 - **Zero Trust**: Default deny in VLAN 10; explicit promotion to VLAN 20 after verification.
 
-Good luck on the demo! ✨
+
